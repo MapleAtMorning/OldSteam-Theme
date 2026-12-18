@@ -1,17 +1,17 @@
-[class^="_3mz8wQ6Q44B8P7pzPP4Iyw"]{
+[class^="sVA9AvgOey4-"]{
     border: var(--Outset);
     padding: 0px 15px;
     background-color: var(--GreenBG);
 }
 
-[class^="_1rDh5rXSFZJOqCa4UpnI4z"]{
+[class^="XE0-5ReyAJc-"]{
     padding: 5px !important;
     background-color: var(--GreenBG);
     border: var(--Outset);
     margin-bottom: 15px;
 }
 
-[class^="_1ENHEsrSLcTRtPQFl1F-wL"]{
+[class^="q3O-Z2poN58-"]{
     border: none !important;
 }
 
@@ -96,12 +96,12 @@ input[type="radio"]:focus{
     background: var(--DarkGreenBG) !important;
 }
 
-.DialogButton.disabled, .DialogButton.Disabled, .DialogButton.disabled:hover, .DialogButton.Disabled:hover{
+.DialogButton._4X5-n9MaD8g-, .DialogButton.Disabled, .DialogButton._4X5-n9MaD8g-:hover, .DialogButton.Disabled:hover{
     color: var(--DisabledText1) !important;
     background-color: var(--DarkGreenBG) !important;
 }
 
-.DialogInput, .DialogTextInputBase{
+.DialogInput, .YyJ0uMc319A-{
     background-color: var(--DarkGreenBG) !important;
     box-shadow: none !important;
     border-radius: 0% !important;
@@ -144,7 +144,7 @@ input[type="radio"]:focus{
     text-transform: none;
 }
 
-.DialogLabel.w_ZWyQas4jedC6a1AHA5Z{
+.DialogLabel.rk0SA-hhMUk-{
     color: var(--Maize);
 }
 

@@ -92,7 +92,7 @@ img.game_header_image_full{
     color: var(--OffWhite);
 }
 
-.glance_ctn .user_reviews .subtitle, .glance_ctn .subtitle, .glance_ctn .user_reviews, .glance_ctn .release_date .subtitle, .glance_ctn .dev_row .subtitle, .glance_ctn .dev_row .column{
+.glance_ctn .user_reviews ._1qdfTWloriU-, .glance_ctn ._1qdfTWloriU-, .glance_ctn .user_reviews, .glance_ctn .release_date ._1qdfTWloriU-, .glance_ctn .dev_row ._1qdfTWloriU-, .glance_ctn .dev_row .column{
     color: var(--DisabledText1);
     font-size: 12px;
     text-transform: none !important;
@@ -406,7 +406,7 @@ img.game_header_image_full{
 }
 
 /* Game Already Owned ============================================================================================================ */
-body.v6 .game_area_already_owned.page_content{
+body.Dkzap317Nac- .game_area_already_owned.page_content{
     background: var(--GreenBG);
     border: var(--Outset);
     color: var(--OffWhite);

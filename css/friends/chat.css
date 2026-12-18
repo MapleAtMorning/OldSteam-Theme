@@ -72,21 +72,21 @@
     transform: scale(1);
 }
 
-.inviteAnotherFriendButton .SVGIcon_Button{
+.inviteAnotherFriendButton .-eVfE6paXhA-{
     fill: var(--OffWhite);
     transition: none;
 }
 
-.inviteAnotherFriendButton:hover .SVGIcon_Button{
+.inviteAnotherFriendButton:hover .-eVfE6paXhA-{
     fill: var(--Maize);
 }
 
-.inviteAnotherFriendButton .SVGIcon_Button line{
+.inviteAnotherFriendButton .-eVfE6paXhA- line{
     transition: none;
     stroke: var(--OffWhite);
 }
 
-.inviteAnotherFriendButton:hover .SVGIcon_Button line{
+.inviteAnotherFriendButton:hover .-eVfE6paXhA- line{
     stroke: var(--Maize);
 }
 
@@ -120,7 +120,7 @@
     padding: 1px 4px;
 }
 
-._2gP0DqVyb1aEACymAe6if3 ._1IEiKQnjHpIv-m601y6hvP:not(.disabled), .VoiceToggle:not(.Disabled), .VoiceToggle:not(.Disabled):hover{
+._2gP0DqVyb1aEACymAe6if3 ._1IEiKQnjHpIv-m601y6hvP:not(._4X5-n9MaD8g-), .VoiceToggle:not(.Disabled), .VoiceToggle:not(.Disabled):hover{
     background: var(--GreenBG);
     color: var(--OffWhite);
     opacity: 1;
@@ -151,7 +151,7 @@
     color: var(--OffWhite);
 }
 
-._1IEiKQnjHpIv-m601y6hvP .SVGIcon_Submit, ._1IEiKQnjHpIv-m601y6hvP .SVGIcon_Submit path, .friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom, .VoiceToggleIconCtn{
+._1IEiKQnjHpIv-m601y6hvP .SVGIcon_Submit, ._1IEiKQnjHpIv-m601y6hvP .SVGIcon_Submit path, .friendsui-container .-eVfE6paXhA-.SVGIcon_VoiceRoom, .VoiceToggleIconCtn{
     fill: currentColor !important;
     color: inherit;
 }
@@ -160,7 +160,7 @@
     color: var(--OffWhite);
 }
 
-._1IEiKQnjHpIv-m601y6hvP._24xNxnnkSf6A1WY3MnCCeg:hover svg, ._1IEiKQnjHpIv-m601y6hvP.K-lPMiafCuZRqjfXykujt:hover svg, ._2gP0DqVyb1aEACymAe6if3 ._1IEiKQnjHpIv-m601y6hvP:not(.disabled):hover svg, .VoiceToggle:not(.Disabled):hover svg{
+._1IEiKQnjHpIv-m601y6hvP._24xNxnnkSf6A1WY3MnCCeg:hover svg, ._1IEiKQnjHpIv-m601y6hvP.K-lPMiafCuZRqjfXykujt:hover svg, ._2gP0DqVyb1aEACymAe6if3 ._1IEiKQnjHpIv-m601y6hvP:not(._4X5-n9MaD8g-):hover svg, .VoiceToggle:not(.Disabled):hover svg{
     color: var(--Maize) !important;
 }
 

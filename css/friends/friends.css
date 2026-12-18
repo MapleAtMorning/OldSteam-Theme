@@ -102,16 +102,16 @@
     filter: brightness(1);
 }
 
-.quickAccessFriends .favoriteElement .friend .avatarHolder img, .quickAccessFriends .favoriteElement .friend .playerName{
+.quickAccessFriends .favoriteElement .friend .smhvevvCFp8- img, .quickAccessFriends .favoriteElement .friend .DiM-YEuAiRQ-{
     transition: none;
 }
 
-.quickAccessFriends .favoriteElement:hover .friend .avatarHolder{
+.quickAccessFriends .favoriteElement:hover .friend .smhvevvCFp8-{
     transform: scale(0.86);
     
 }
 
-.quickAccessFriends .favoriteElement:hover .friend .playerName{
+.quickAccessFriends .favoriteElement:hover .friend .DiM-YEuAiRQ-{
     color: var(--Maize);
 }
 
@@ -119,7 +119,7 @@
     fill: var(--OffWhite);
 }
 
-:not(.friendInviteContainer) .online .ContextMenuButton:hover .SVGIcon_DownArrowContextMenu, :not(.friendInviteContainer) .ingame .ContextMenuButton .SVGIcon_DownArrowContextMenu{
+:not(.friendInviteContainer) .online .ContextMenuButton:hover .SVGIcon_DownArrowContextMenu, :not(.friendInviteContainer) .KyChXFxK0cQ- .ContextMenuButton .SVGIcon_DownArrowContextMenu{
     fill: var(--Maize);
 }
 
@@ -192,7 +192,7 @@
     border-top: 1px solid var(--Maize);
 }
 
-.friend.ingame, .ingame .r62qzcdJQ0qezZglOtiUX{
+.friend.KyChXFxK0cQ-, .KyChXFxK0cQ- .r62qzcdJQ0qezZglOtiUX{
     color: var(--Maize);
 }
 
@@ -200,7 +200,7 @@
     color: var(--OffWhite);
 }
 
-.ingame._27M2GicEvwcoEI5R0FSKi9 ._1k82NiWym4STegDGxRBHz2, .ingame ._2nrSdZqzl3e01VZleoVaWp ._1k82NiWym4STegDGxRBHz2{
+.KyChXFxK0cQ-._27M2GicEvwcoEI5R0FSKi9 ._1k82NiWym4STegDGxRBHz2, .KyChXFxK0cQ- ._2nrSdZqzl3e01VZleoVaWp ._1k82NiWym4STegDGxRBHz2{
     color: var(--Maize);
     opacity: 0.65;
 }
@@ -213,7 +213,7 @@
     transition: none;
 }
 
-.ingame .avatarStatus{
+.KyChXFxK0cQ- .avatarStatus{
     background: var(--Maize)
 }
 
@@ -236,11 +236,11 @@
     box-shadow: none;
 }
 
-._1YsWjZbxFewllb2PX6ZhNm.ingame .SVGIcon_MobilePhone path{
+._1YsWjZbxFewllb2PX6ZhNm.KyChXFxK0cQ- .SVGIcon_MobilePhone path{
     fill: var(--Maize);
 }
 
-.friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive, .friendStatusHover.online:hover, .friendStatusHover.online.Friend_ContextMenuActive, .friendStatusHover.offline:hover, .friendStatusHover.offline.Friend_ContextMenuActive{
+.friendStatusHover.KyChXFxK0cQ-:hover, .friendStatusHover.KyChXFxK0cQ-.Friend_ContextMenuActive, .friendStatusHover.online:hover, .friendStatusHover.online.Friend_ContextMenuActive, .friendStatusHover.offline:hover, .friendStatusHover.offline.Friend_ContextMenuActive{
     background: transparent;
 }
 
@@ -261,7 +261,7 @@
     color: inherit !important;
 }
 
-.FriendPicker_ChosenFriend .SVGIcon_X_Line line{
+.FriendPicker_ChosenFriend .NjtHVWI4a6c- line{
     stroke: currentColor !important;
 }
 
@@ -315,7 +315,7 @@
     color: var(--OffWhite);
 }
 
-.contextMenuUnselectable, .contextMenuUnselectable.disabled, .contextMenuGameTitle, .contextMenuBroadcast, .contextMenuGameOptions{
+.contextMenuUnselectable, .contextMenuUnselectable._4X5-n9MaD8g-, .contextMenuGameTitle, .contextMenuBroadcast, .contextMenuGameOptions{
     background: transparent;
 }
 

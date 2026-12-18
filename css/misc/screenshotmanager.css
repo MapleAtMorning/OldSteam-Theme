@@ -8,7 +8,7 @@
     color: var(--OffWhite);
 }
 
-._1FPJYJrOP3sGOAaFkUKvsa.Secondary, ._1FPJYJrOP3sGOAaFkUKvsa.Secondary.Disabled{
+._1FPJYJrOP3sGOAaFkUKvsa.Jas3Hp3fn2A-, ._1FPJYJrOP3sGOAaFkUKvsa.Jas3Hp3fn2A-.Disabled{
     background: var(--GreenBG);
     border: var(--Outset);
     border-radius: 0%;
@@ -16,12 +16,12 @@
     transition: none;
 }
 
-._1FPJYJrOP3sGOAaFkUKvsa.Secondary:hover{
+._1FPJYJrOP3sGOAaFkUKvsa.Jas3Hp3fn2A-:hover{
     background: var(--GreenBG);
     color: var(--Maize);
 }
 
-._1FPJYJrOP3sGOAaFkUKvsa.Secondary:active{
+._1FPJYJrOP3sGOAaFkUKvsa.Jas3Hp3fn2A-:active{
     background: var(--DarkGreenBG);
     border: var(--Inset);
 }

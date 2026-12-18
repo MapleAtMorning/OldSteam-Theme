@@ -1,22 +1,22 @@
-._36VpVPlpKPUM0pVoKojRbG{
+.mC2Ic-l8mtE-{
     border: var(--Outset);
 }
 
-._1Lfu7heMNRsXXo1Yfzsp17{
+.rQI6dgbsOYs-{
     box-shadow: none;
     background: var(--DarkGreenBG);
 }
 
-.bAmL1RoRQJ72mvxRb_Mi_{
+.r3gNJKnwsTA-{
     -webkit-mask-image: none;
     mask-image: none;
 }
 
-._1-MBEyCblWLDI_ymHW40W8 ._2yt71EY8-YdWa8dBEE1DAW{
+.DKLeSTQtuO8- .O3vM9Si6PLI-{
     color: var(--Maize);
 }
 
-._1DyzX9pEE7A4y0qHu9FVmp, ._36VpVPlpKPUM0pVoKojRbG ._39nnaT_CLE0m_WXVIrAwaG{
+.UOLUB196Mho-, .mC2Ic-l8mtE- .NDFizXyzUmY-{
     box-shadow: none;
     border: var(--Outset);
     background: var(--GreenBG);
@@ -24,17 +24,17 @@
     position: relative;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG{
+.NDFizXyzUmY-{
     background: transparent;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG ._3KynfhyRTjRbiUVeqUdUBJ.HasComments{
+.NDFizXyzUmY- .pqp-DqOpCA4-.HKM2D97BPi0-{
     width: fit-content;
     position: absolute;
     right: 0;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX{
+.NDFizXyzUmY- .lVyUkqu-fUk-{
     margin: 0;
     background-color: var(--GreenBG);
     color: var(--DimListText);
@@ -42,29 +42,29 @@
     min-height: 32px;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX:hover{
+.NDFizXyzUmY- .lVyUkqu-fUk-:hover{
     color: var(--OffWhite);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .FPxfNOUIyMTxA5iyxVWGX:active{
+.NDFizXyzUmY- .lVyUkqu-fUk-:active{
     color: var(--Maize);
     border: var(--Inset);
     background-color: var(--DarkGreenBG);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentHeader .CommentTime{
+.NDFizXyzUmY- ._9kkOwC5QNik- .XwnZTIKu-4I- ._67utDc9WeGQ-{
     color: var(--Label);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentText{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .csaudnUiIaQ-{
     color: var(--OffWhite);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton .CommentRating{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc- .eggQM7E7QME-{
     color: inherit;
 } 
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-{
     color: var(--DimListText);
     background: var(--GreenBG);
     border: var(--Outset);
@@ -72,28 +72,28 @@
     transition: none;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton:hover{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-:hover{
     color: var(--OffWhite);
     background: var(--GreenBG);
 }
 
 /* Hopeful wishing that they eventually add :has support lol */
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton:has(.UserRated), ._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton:active{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-:has(._1V2MPt8q-5c-), .NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc-:active{
     color: var(--Maize);
     background: var(--DarkGreenBG);
     border: var(--Inset);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRatingButton .UserRated{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .LRe067IbWHc- ._1V2MPt8q-5c-{
     color: var(--Maize);
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRating svg path{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .eggQM7E7QME- svg path{
     fill: currentColor;
     stroke: currentColor;
     color: inherit;
 }
 
-._39nnaT_CLE0m_WXVIrAwaG .Comment .CommentBody .CommentControls .CommentRating svg{
+.NDFizXyzUmY- ._9kkOwC5QNik- ._-5T99bc9jZs- .qKfESF8qDkU- .eggQM7E7QME- svg{
     opacity: 1 !important;
 }
