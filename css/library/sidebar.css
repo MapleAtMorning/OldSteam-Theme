@@ -58,11 +58,22 @@
     background-color: var(--GreenBG);
 }
 
-[class^="-yCjeuJalIE-"] ._1QFFkxM5hw-43miIiylbwq svg{
-    fill: var(--Maize) !important;
+/* Ready to play & Activity Buttons Disabled*/
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s- svg{
+    fill: var(--OffWhite);
 }
-[class^="-yCjeuJalIE-"] ._1QFFkxM5hw-43miIiylbwq circle, [class^="-yCjeuJalIE-"] ._1QFFkxM5hw-43miIiylbwq polyline{
-    stroke: var(--Maize) !important;
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s- svg circle, 
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s- svg polyline{
+    stroke: var(--OffWhite);
+}
+
+/* Ready to play & Activity Buttons Enabled*/
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-.RQcpt2-HN6o- svg{
+    fill: var(--Maize);
+}
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-.RQcpt2-HN6o- svg circle, 
+._74kpZ34FrZw- .TBGS58hoGt8- .-yCjeuJalIE- ._7U251swWt7s-.RQcpt2-HN6o- svg polyline{
+    stroke: var(--Maize);
 }
 
 [class^="_74kpZ34FrZw-"]{

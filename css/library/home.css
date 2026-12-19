@@ -451,14 +451,9 @@ button.DialogButton.Cv9FtVLp73o-::before{
     color: var(--Label);
 }
 
+/* Murder copies of in family when hovering a game in home */
 .T22rEp1mxQc-{
-    display: inline;
-    bottom: 69px;
-    position: absolute;
-    width: max-content;
-    height: auto;
-    background-color: var(--LightGreenBG);
-    border: var(--Outset);
+    display: none;
 }
 
 .WQSNLMBAcS4-{

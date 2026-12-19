@@ -184,7 +184,8 @@
     border: var(--Inset);
 }
 
-._2hL6ssOeMwczcGsrkJWupl{
+/* Shadows */
+.u-hyk5J5tIY-{
     display: none;
 }
 
@@ -192,18 +193,39 @@
     border-top: 1px solid var(--Maize);
 }
 
-.friend.KyChXFxK0cQ-, .KyChXFxK0cQ- .r62qzcdJQ0qezZglOtiUX{
+/* Friend Ingame Name + Away */
+.friend.ingame, .friend .ingame .DiM-YEuAiRQ-, .friend .ingame .rALHh8gNXzk-{
     color: var(--Maize);
 }
 
-.friend.online, .online .r62qzcdJQ0qezZglOtiUX, .online ._2wpaptjZY-3Gn1HOPlL85O._1k82NiWym4STegDGxRBHz2{
-    color: var(--OffWhite);
-}
-
-.KyChXFxK0cQ-._27M2GicEvwcoEI5R0FSKi9 ._1k82NiWym4STegDGxRBHz2, .KyChXFxK0cQ- ._2nrSdZqzl3e01VZleoVaWp ._1k82NiWym4STegDGxRBHz2{
+/* Friend Ingame Status (Game) */
+.friend .ingame .-rLUGeiOB5k-{
     color: var(--Maize);
     opacity: 0.65;
 }
+
+/* Friend Ingame Activity (Deadlock: Ivy 0 min) */
+.friend .ingame .KzNkmPbkAaI-{
+    color: var(--Maize);
+    opacity: 0.45;
+}
+
+/* Friend's online status (Online) */
+.friend.online, .online .DiM-YEuAiRQ-, .online .-rLUGeiOB5k-{
+    color: var(--OffWhite);
+}
+
+/* Friend Online Away (ZZZ) */
+.friend .online .rALHh8gNXzk-{
+    color: var(--OffWhite);
+    opacity: 0.65;
+}
+
+/* Friend Phone (All Statuses) */
+.friend .SVGIcon_MobilePhone path{
+    fill: currentColor !important;
+}
+
 
 ._338kJp62vHY5iDbsraaiKD{
     box-shadow: none;
@@ -217,16 +239,13 @@
     background: var(--Maize)
 }
 
-._1YsWjZbxFewllb2PX6ZhNm.online .SVGIcon_MobilePhone path{
-    fill: currentColor;
-}
 
 ._3EzTyjJx_tZUEIHygPwAeC.Dim.online ._1DArl3Gs9lXPcZdmCIlDJa, ._3EzTyjJx_tZUEIHygPwAeC.online ._1DArl3Gs9lXPcZdmCIlDJa{
     color: var(--OffWhite);
     text-shadow: none;
 }
 
-._3EzTyjJx_tZUEIHygPwAeC.Dim.in-game ._1DArl3Gs9lXPcZdmCIlDJa, ._3EzTyjJx_tZUEIHygPwAeC.in-game ._1DArl3Gs9lXPcZdmCIlDJa{
+._3EzTyjJx_tZUEIHygPwAeC.Dim.ingame ._1DArl3Gs9lXPcZdmCIlDJa, ._3EzTyjJx_tZUEIHygPwAeC.ingame ._1DArl3Gs9lXPcZdmCIlDJa{
     color: var(--Maize);
     text-shadow: none;
 }
