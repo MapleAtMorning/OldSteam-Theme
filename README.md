@@ -6,6 +6,9 @@
   <p>To make a long story short, the glory days of this skin are behind it. <sup>(but it might still work!)</sup> </p>
   <p>Thanks for downloading, using, and enjoying it.</p>
 
+  <h3>Maintained Alternative</h3>
+  <h4>https://steambrew.app/theme/FfYRkTcqvqCCKj0OJKko<h4>
+    
   <h1>OldSteam</h1>
   The uncanny valley between modern steam and old vgui<br>
   <sub>we aren't fancy enough for a logo</sub>
